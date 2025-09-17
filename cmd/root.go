@@ -1,6 +1,5 @@
 /*
 Copyright © 2025 3rickDJ
-
 */
 package cmd
 
@@ -17,13 +16,13 @@ var cfgFile string
 // rootCmd represents the base command when called without any subcommands
 var rootCmd = &cobra.Command{
 	Use:   "gocli",
-	Short: "A brief description of your application",
-	Long: `A longer description that spans multiple lines and likely contains
-examples and usage of using your application. For example:
+	Short: "get the best price for each gram",
+	Long: `gocli es una herramienta para probar como hacer un cli con go
 
-Cobra is a CLI library for Go that empowers applications.
-This application is a tool to generate the needed files
-to quickly create a Cobra application.`,
+	Puede funcionar para darle dos precios y dos gramajes y te dará un
+	resumen de cuál producto te conviene comprar y lo almacenará en una
+	base de datos ligera
+	`,
 	// Uncomment the following line if your bare application
 	// has an action associated with it:
 	// Run: func(cmd *cobra.Command, args []string) { },
